@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa Hàng Công Nghệ - Giới Thiệu Sản Phẩm</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+     <button id="backToTop" title="Lên đầu trang"><i class="fas fa-chevron-up"></i></button>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Tech<span>Store</span></div>
+            <ul class="nav-links">
+                <li><i class="fas fa-moon" id="darkModeBtn" style="cursor:pointer;"></i></li>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#products">Sản phẩm</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Thế Giới Công Nghệ Mới</h1>
+            <p>Khám phá bộ sưu tập sản phẩm mới nhất 2026</p>
+            <a href="#products" class="btn-main">Xem Ngay</a>
+        </div>
+    </section>
+
+    <div class="search-container">
+    <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" id="searchInput" placeholder="Bạn tìm sản phẩm gì? (ví dụ: iPhone, Macbook...)" onkeyup="searchProduct()">
+    </div>
+</div>
+
+    <div class="filter-tabs">
+    <button class="tab-btn active" onclick="filterCat('all')">Tất cả</button>
+    <button class="tab-btn" onclick="filterCat('iphone')">iPhone</button>
+    <button class="tab-btn" onclick="filterCat('macbook')">Macbook</button>
+    <button class="tab-btn" onclick="filterCat('accessory')">Phụ kiện</button>
+</div>
+
+    <section class="products" id="products">
+        <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <div class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3>iPhone 15 Pro Max</h3>
+                    <p class="price">28.990.000đ</p>
+                    <img src="img/ip15.jpg" alt="iPhone 15 Pro Max">
+                    <p class="desc">Chip A17 Pro mạnh mẽ, khung Titan siêu bền.</p>
+                    <a href="#" class="btn-contact">Liên hệ tư vấn</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3>MacBook Air M3</h3>
+                    <p class="price">26.490.000đ</p>
+                    <img src="img/macbok.jpg" alt="MacBook Air M3">
+                    <p class="desc">Thiết kế mỏng nhẹ, hiệu năng vượt trội cho đồ họa.</p>
+                    <a href="#" class="btn-contact">Liên hệ tư vấn</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3>Sony WH-1000XM5</h3>
+                    <p class="price">6.990.000đ</p>
+                    <img src="img/sony.jpg" alt="Sony WH-1000XM5">
+                    <p class="desc">Chống ồn đỉnh cao, âm thanh chân thực.</p>
+                    <a href="#" class="btn-contact">Liên hệ tư vấn</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3>Apple Watch Series 9</h3>
+                    <p class="price">9.290.000đ</p>
+                    <img src="img/wat.jpg" alt="Apple Watch Series 9">
+                    <p class="desc">Theo dõi sức khỏe thông minh, màn hình luôn hiển thị.</p>
+                    <a href="#" class="btn-contact">Liên hệ tư vấn</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <p>&copy; 2024 TechStore - Website giới thiệu sản phẩm đơn giản</p>
+            <p>Hotline: 0123 456 789 | Địa chỉ: Hà Nội, Việt Nam</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+ <a href="tel:0123456789" class="btn-call-fixed">
+        <i class="fas fa-phone-alt"></i>
+        <span>Gọi ngay: 0123.456.789</span> 
+
+
+        <div id="contactModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div class="icon-success">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        <h2>Gửi yêu cầu thành công!</h2>
+        <p>Cảm ơn bạn đã quan tâm. Đội ngũ <b>TechStore</b> sẽ liên hệ tư vấn cho bạn trong vòng 15 phút tới.</p>
+        <button class="btn-done">Đồng ý</button>
+    </div>
+</div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
